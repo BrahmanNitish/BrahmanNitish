@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+Hi 👋 I'm a B.Tech CSE Student
+
+• Aspiring Software Developer
+• Strong in Python, Java & DSA
+• Interested in Web Development
+• Actively looking for Internship opportunities
+
+Tech Stack:
+Python | Java | HTML | CSS | JavaScript | SQL
+
 <!--
 **BrahmanNitish/BrahmanNitish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
